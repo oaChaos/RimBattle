@@ -1,0 +1,6 @@
+<?xml version="1.0" ?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="8dp" android:gravity="center" android:background="@drawable/bb_button">
+    <ImageView android:id="@+id/avatar" android:layout_width="60dp" android:layout_height="65dp" android:scaleType="fitCenter" android:importantForAccessibility="no"/>
+    <TextView android:id="@+id/name" android:text="" style="@style/BBText" android:textStyle="bold" android:textColor="#F5F4EE" android:gravity="center"/>
+    <TextView android:id="@+id/info" android:text="" style="@style/BBText" android:textSize="13sp" android:gravity="center"/>
+</LinearLayout>

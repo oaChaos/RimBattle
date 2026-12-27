@@ -1,0 +1,11 @@
+<?xml version="1.0" ?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp" android:background="#111920">
+        <TextView android:id="@+id/back" android:text="‹   设置" style="@style/BBTitle"/>
+        <TextView android:id="@+id/map" android:text="地图  ·  平原   ›" style="@style/BBButton"/>
+        <Switch android:id="@+id/items" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="公共道具" android:minHeight="48dp"/>
+        <Switch android:id="@+id/digits" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="伤害、回血与拾取提示"/>
+        <TextView android:id="@+id/info" android:text="智人的专属道具始终开启。设置自动保存在本机。对战采用自动反弹，瞄准时不会停止移动。点击播报可查看数据。" style="@style/BBText"/>
+        <TextView android:id="@+id/home" android:text="返回主菜单" style="@style/BBAction"/>
+    </LinearLayout>
+</ScrollView>

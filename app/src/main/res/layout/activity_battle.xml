@@ -1,0 +1,16 @@
+<?xml version="1.0" ?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="12dp" android:background="#111920">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <TextView android:id="@+id/mode" android:text="自由对战" style="@style/BBText" android:layout_width="0dp" android:layout_weight="1"/>
+        <TextView android:id="@+id/clock" android:text="00:00" style="@style/BBText" android:layout_width="wrap_content" android:textColor="#9BD2C9"/>
+    </LinearLayout>
+    <TextView android:id="@+id/summary" android:text="" style="@style/BBText" android:textSize="13sp" android:gravity="center"/>
+    <FrameLayout android:id="@+id/arena" android:layout_height="0dp" android:layout_weight="1" android:layout_width="match_parent"/>
+    <TextView android:id="@+id/feed" android:text="战斗记录  ›" style="@style/BBText" android:gravity="end|center_vertical" android:minHeight="46dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <TextView android:id="@+id/pause" android:text="暂停" style="@style/BBButton" android:layout_width="0dp" android:layout_weight="1"/>
+        <TextView android:id="@+id/speed" android:text="1×" style="@style/BBButton" android:layout_width="0dp" android:layout_weight="1"/>
+        <TextView android:id="@+id/stats" android:text="数据" style="@style/BBButton" android:layout_width="0dp" android:layout_weight="1"/>
+        <TextView android:id="@+id/options" android:text="菜单" style="@style/BBButton" android:layout_width="0dp" android:layout_weight="1"/>
+    </LinearLayout>
+</LinearLayout>

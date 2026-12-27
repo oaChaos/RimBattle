@@ -1,0 +1,11 @@
+<?xml version="1.0" ?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="12dp" android:background="#111920">
+    <TextView android:id="@+id/back" android:text="‹   自由对战" style="@style/BBTitle"/>
+    <LinearLayout android:id="@+id/counts" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/hint" android:text="点击卡片更换角色" style="@style/BBText"/>
+    <GridView android:id="@+id/grid" android:layout_height="0dp" android:layout_weight="1" android:layout_width="match_parent" android:numColumns="2" android:horizontalSpacing="8dp" android:verticalSpacing="8dp" android:stretchMode="columnWidth" android:listSelector="@android:color/transparent"/>
+    <TextView android:id="@+id/shuffle" android:text="重新随机" style="@style/BBButton"/>
+    <TextView android:id="@+id/map" android:text="地图  ·  平原   ›" style="@style/BBButton"/>
+    <Switch android:id="@+id/items" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="公共道具" android:minHeight="48dp"/>
+    <TextView android:id="@+id/start" android:text="开始对战" style="@style/BBAction"/>
+</LinearLayout>
